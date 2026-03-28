@@ -1,0 +1,58 @@
+# ==============================================================================
+# Arquiteto-Chefe: David Wallace Marques Ferreira
+# Projeto: MicroservicesJWT (Clean Architecture + JWT + Docker)
+# ==============================================================================
+
+# ==============================================================================
+# .NET / C# Base
+# ==============================================================================
+[Bb]in/
+[Oo]bj/
+[Oo]ut/
+*.user
+*.userosscache
+*.sln.docstates
+
+# Visual Studio / Visual Studio Code
+.vs/
+.vscode/
+*.suo
+*.userprefs
+
+# Test results
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+*.trx
+*.coverage
+
+# ==============================================================================
+# Databases (SQLite)
+# ==============================================================================
+# Ignora arquivos locais de banco de dados para evitar vazamento do cofre de senhas
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# ==============================================================================
+# Environment Variables & Secrets
+# ==============================================================================
+# Protege as chaves Jwt (SecretKey) de vazamento acidental para o GitHub
+.env
+.env.*
+!.env.example
+appsettings.Development.json
+appsettings.Local.json
+secrets.json
+
+# ==============================================================================
+# OS Generated (Arquivos de Sistema)
+# ==============================================================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
